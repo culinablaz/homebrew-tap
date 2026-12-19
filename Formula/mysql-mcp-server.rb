@@ -3,7 +3,7 @@ class MysqlMcpServer < Formula
   homepage "https://github.com/culinablaz/mysql-mcp-server"
   # The release workflow of culinablaz/mysql-mcp-server moves url and sha256 to each new release.
   url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.1.0/mysql-mcp-server-0.1.0.jar"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "830290ac881ba1a64bd286e6ce1ca5f62c1fe6b3ce9e0275b9f407b441cc6a79"
   license "Apache-2.0"
 
   depends_on "openjdk@21"
