@@ -3,29 +3,29 @@
 class MysqlMcpServer < Formula
   desc "MCP server that gives AI agents guarded access to MySQL and MariaDB"
   homepage "https://github.com/culinablaz/mysql-mcp-server"
-  version "0.2.1"
+  version "0.3.0"
   license "Apache-2.0"
 
   # Each bundle carries its own Java runtime, so the formula depends on nothing.
   on_macos do
     on_arm do
-      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.2.1/mysql-mcp-server-0.2.1-macos-arm64.tar.gz"
-      sha256 "69a2fcdc5d1b02796def8b13bbba4863e8157e2a61d9916e459ee9b69917dc98"
+      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.3.0/mysql-mcp-server-0.3.0-macos-arm64.tar.gz"
+      sha256 "09c2392e4707026c600a84afbc8943e2cb2b99ade2c50857a87ccf131f546552"
     end
     on_intel do
-      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.2.1/mysql-mcp-server-0.2.1-macos-x64.tar.gz"
-      sha256 "b6e4cca3179cb2c335174aadbfe081d450c327a2823cc6e4132d3f0491272634"
+      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.3.0/mysql-mcp-server-0.3.0-macos-x64.tar.gz"
+      sha256 "9f7824745754d9fdb31a24a37f72a1fbabb9ac8e9ef71462764423d0189a457f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.2.1/mysql-mcp-server-0.2.1-linux-arm64.tar.gz"
-      sha256 "c57e86612041060f568cd32f0f2ba85afc65632b263e16640ba89acae897b558"
+      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.3.0/mysql-mcp-server-0.3.0-linux-arm64.tar.gz"
+      sha256 "31629375899661cb45b30e73578a836e31e2c2c45d336ef793c0bc44fbbbc4df"
     end
     on_intel do
-      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.2.1/mysql-mcp-server-0.2.1-linux-x64.tar.gz"
-      sha256 "a027c90cab73ae78627838b2200a51cdcf09f5a986e41cb65e0aa4238f33ea27"
+      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.3.0/mysql-mcp-server-0.3.0-linux-x64.tar.gz"
+      sha256 "f9ec756e3a29d1d8ae752473f8fe3d7adc4c61267b4b5c3bd5a2f8399e44c727"
     end
   end
 
@@ -40,7 +40,7 @@ class MysqlMcpServer < Formula
   def caveats
     <<~EOS
       Open the setup page to add a connection and add the server to your editors:
-        mysql-mcp-server --ui
+        mysql-mcp-server
     EOS
   end
 
