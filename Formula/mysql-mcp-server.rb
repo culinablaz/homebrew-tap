@@ -3,29 +3,29 @@
 class MysqlMcpServer < Formula
   desc "MCP server that gives AI agents guarded access to MySQL and MariaDB"
   homepage "https://github.com/culinablaz/mysql-mcp-server"
-  version "0.6.0"
+  version "0.7.0"
   license "Apache-2.0"
 
   # Each bundle carries its own Java runtime, so the formula depends on nothing.
   on_macos do
     on_arm do
-      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.6.0/mysql-mcp-server-0.6.0-macos-arm64.tar.gz"
-      sha256 "925d1fc32ac7a8c1697cc65473c61187d3f81e5c532335a04874f7ac448b328a"
+      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.7.0/mysql-mcp-server-0.7.0-macos-arm64.tar.gz"
+      sha256 "d3be00d8c59e0aa1d338ca4f94f13f8c93702198ac58aec6733ba9f3192ea07d"
     end
     on_intel do
-      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.6.0/mysql-mcp-server-0.6.0-macos-x64.tar.gz"
-      sha256 "6a2cd23e074561508cb76f5ed0ca595cafcbea9096435f5365b44cea03d549f5"
+      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.7.0/mysql-mcp-server-0.7.0-macos-x64.tar.gz"
+      sha256 "236cc9c23cd4fcc61782af1d499da67316a00201ecdff7964c3d271cea8e5c0c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.6.0/mysql-mcp-server-0.6.0-linux-arm64.tar.gz"
-      sha256 "8fea878e8280973fc6623e7f4d2c6eb80fb099424ebe7769b92ec79586f180e5"
+      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.7.0/mysql-mcp-server-0.7.0-linux-arm64.tar.gz"
+      sha256 "7b20286c1b141d49d87d898b15bfba2099347ddd4bb2b3fc6f10f1110dd5c35b"
     end
     on_intel do
-      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.6.0/mysql-mcp-server-0.6.0-linux-x64.tar.gz"
-      sha256 "45c13a5dca4ab2b4e5f2ce424e4e6e1c245801385d709be006de71a5d5af4af8"
+      url "https://github.com/culinablaz/mysql-mcp-server/releases/download/v0.7.0/mysql-mcp-server-0.7.0-linux-x64.tar.gz"
+      sha256 "10eff29024b6f562093f4acab54c101dae46eaf83e54160b00f5a55be13e8d0d"
     end
   end
 
