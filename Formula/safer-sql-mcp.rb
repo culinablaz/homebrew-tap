@@ -3,29 +3,29 @@
 class SaferSqlMcp < Formula
   desc "MCP server that gives AI agents guarded access to MySQL and MariaDB"
   homepage "https://github.com/culinablaz/safer-sql-mcp"
-  version "0.8.0"
+  version "0.9.0"
   license "Apache-2.0"
 
   # Each bundle carries its own Java runtime, so the formula depends on nothing.
   on_macos do
     on_arm do
-      url "https://github.com/culinablaz/safer-sql-mcp/releases/download/v0.8.0/safer-sql-mcp-0.8.0-macos-arm64.tar.gz"
-      sha256 "858154a27aef053c85adf019a11f1b65c35b0ecf6512ae32ebcc0ce01af36862"
+      url "https://github.com/culinablaz/safer-sql-mcp/releases/download/v0.9.0/safer-sql-mcp-0.9.0-macos-arm64.tar.gz"
+      sha256 "f61d56f8d2109e64a8a79269cc5aa828c3a5d70e8fa594c9d83002107fe80aaa"
     end
     on_intel do
-      url "https://github.com/culinablaz/safer-sql-mcp/releases/download/v0.8.0/safer-sql-mcp-0.8.0-macos-x64.tar.gz"
-      sha256 "6fa18895e72bb279c9b0b493282383ab4cd6f7517414cde42993850c45c7e85c"
+      url "https://github.com/culinablaz/safer-sql-mcp/releases/download/v0.9.0/safer-sql-mcp-0.9.0-macos-x64.tar.gz"
+      sha256 "1ef8e80107d12d9237018fb69d31081f062a6e707616c5720c8efa7908926cd0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/culinablaz/safer-sql-mcp/releases/download/v0.8.0/safer-sql-mcp-0.8.0-linux-arm64.tar.gz"
-      sha256 "59d1785b20ab9ce879cf07ee2c837e3a410b022b4bb57056530188101ab43d97"
+      url "https://github.com/culinablaz/safer-sql-mcp/releases/download/v0.9.0/safer-sql-mcp-0.9.0-linux-arm64.tar.gz"
+      sha256 "163cdb0eda6feb1a66b31404060deb91992838e39a456e76552e800f9b0a216a"
     end
     on_intel do
-      url "https://github.com/culinablaz/safer-sql-mcp/releases/download/v0.8.0/safer-sql-mcp-0.8.0-linux-x64.tar.gz"
-      sha256 "58e3024de34e2b3e9b81b4544b748ab993a4166f3ea0860f1f6dfc9ff3d324bc"
+      url "https://github.com/culinablaz/safer-sql-mcp/releases/download/v0.9.0/safer-sql-mcp-0.9.0-linux-x64.tar.gz"
+      sha256 "a545c9fc0761d7f1e8464439d5c9914f90d196b4a1360b3fe609dc1a17d061e3"
     end
   end
 
